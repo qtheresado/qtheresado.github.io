@@ -1,1 +1,203 @@
+/* ========== RESET & BASE ========== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+body {
+  font-family: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ========== NAVIGATION ========== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #222;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #444;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: #000; }
+
+/* ========== HERO (HOME) ========== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 85vh;
+  padding: 4rem 3rem;
+  max-width: 900px;
+}
+
+.hero-greeting {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.hero-name {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #111;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 560px;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background: #111;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 2px solid #111;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover { background: #fff; color: #111; }
+
+/* ========== PAGE SECTIONS ========== */
+.page-section {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 5rem 3rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  color: #111;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.page-body {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+
+/* ========== RESEARCH CARDS ========== */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2rem;
+  margin: 2.5rem 0;
+}
+
+.research-card {
+  border: 1px solid #ddd;
+  padding: 1.8rem;
+  border-radius: 2px;
+}
+
+.research-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.research-card p {
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ========== CONTACT ========== */
+.contact-flex {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.contact-text { flex: 1; min-width: 220px; }
+
+.contact-form { flex: 2; min-width: 300px; }
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  margin-bottom: 1.2rem;
+  border-radius: 0;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: #333; }
+
+.contact-form textarea { min-height: 140px; resize: vertical; }
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+  color: #aaa;
+  border-top: 1px solid #eee;
+  margin-top: 3rem;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+  nav { padding: 1rem 1.2rem; }
+  .hero, .page-section { padding: 3rem 1.2rem; }
+  .hero-name { font-size: 2.4rem; }
+  .contact-flex { flex-direction: column; gap: 2rem; }
+}
