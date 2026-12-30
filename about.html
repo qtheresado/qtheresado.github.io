@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Quynh Theresa Do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <span class="nav-logo">Quynh Theresa Do</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-section">
+      <h1 class="page-title">Let's Connect</h1>
+
+      <div class="contact-flex">
+
+        <!-- LEFT: short blurb -->
+        <div class="contact-text">
+          <p class="page-body">
+            I am always open for collaboration and more!
+            Feel free to send me a message through my website
+            or connect with me via
+            <a href="https://www.linkedin.com/in/q-theresa-do"
+               target="_blank"
+               style="text-decoration: underline; color: #333;">LinkedIn</a>.
+          </p>
+        </div>
+
+        <!-- RIGHT: contact form (uses Formspree — replace YOUR_FORM_ID) -->
+        <div class="contact-form">
+          <!--
+            HOW TO HOOK UP THE FORM:
+            1. Go to https://formspree.io and create a free account.
+            2. Create a new form and copy the form endpoint (e.g. https://formspree.io/f/abcdefgh).
+            3. Replace action="#" below with that endpoint.
+            Formspree sends submissions straight to your email — no server needed!
+          -->
+          <form action="#" method="POST">
+            <input type="text"  name="name"    placeholder="Full name"  required />
+            <input type="email" name="email"   placeholder="Email"      required />
+            <textarea           name="message" placeholder="Message"    required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Quynh Theresa Do. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+
